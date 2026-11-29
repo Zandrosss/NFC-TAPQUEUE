@@ -1,6 +1,6 @@
 # TapQueue MVP
 
-TapQueue is a simple proof-of-concept queue system for walk-in businesses. Customers can join a queue from a business page, see their position and wait time, and employees can manage the current line from a dashboard.
+TapQueue is a simple proof-of-concept queue system for walk-in businesses. Customers can join a queue from a business page by tapping their mobile device to an NFC Chip, see their position and wait time, and employees can manage the current line from a dashboard.
 
 ## Features implemented
 
