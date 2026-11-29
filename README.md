@@ -65,10 +65,3 @@ set TWILIO_PHONE_NUMBER=your_twilio_number
 
 If the values are not set, the app will print a preview message to the console instead of sending a real SMS.
 
-## Code overview
-
-- app.py: Flask app, SQLite schema, seed data, queue logic, templates, and API routes
-- templates/: HTML pages for the customer queue, confirmation page, employee login, and dashboard
-- static/style.css: basic styling for the MVP
-
-This first version stays intentionally simple and focuses on proving the queue concept end to end.
