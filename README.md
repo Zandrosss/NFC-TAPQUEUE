@@ -32,14 +32,14 @@ TapQueue/
 ## Install dependencies
 
 ```bash
-cd "c:\Users\09zd2\Downloads\NFC TAPQUEUE"
+cd TapQueue
 pip install -r requirements.txt
 ```
 
 ## Run locally
 
 ```bash
-cd "c:\Users\09zd2\Downloads\NFC TAPQUEUE"
+cd TapQueue
 python app.py
 ```
 
